@@ -186,6 +186,44 @@ VERIFY_FILES = {
 
 # ─── helpers ─────────────────────────────────────────────────────────────────
 
+# ── GitHub download fallbacks (shared/pr0t31n_netfallback.py) ────────────────
+# raw.githubusercontent.com and the release-asset CDN go down (or trickle at
+# ~15 KB/s) independently of github.com.  _gh_preflight() checks them once at
+# startup; _gh_fetch() routes a download through local clones, jsDelivr, the
+# GitHub contents API and configured mirrors when they are down.  Degrades to
+# plain urllib if the Shared repo is not installed.
+def _netfb():
+    for _d in (str(Path(__file__).resolve().parent.parent / "shared"),
+               "/opt/pr0t31n/shared"):
+        if os.path.isdir(_d) and _d not in sys.path:
+            sys.path.insert(0, _d)
+    try:
+        import pr0t31n_netfallback
+        return pr0t31n_netfallback
+    except Exception:
+        return None
+
+
+def _gh_preflight() -> None:
+    _nf = _netfb()
+    if _nf is not None:
+        _nf.preflight()
+
+
+def _gh_fetch(url: str, dest, timeout: int = 120) -> bool:
+    """Download *url* to *dest* with GitHub fallbacks.  True on success."""
+    _nf = _netfb()
+    if _nf is not None:
+        return _nf.fetch(url, str(dest), timeout=timeout)
+    try:
+        import urllib.request as _ur
+        with _ur.urlopen(url, timeout=timeout) as _r, open(str(dest), "wb") as _f:
+            shutil.copyfileobj(_r, _f)
+        return True
+    except Exception:
+        return False
+
+
 def banner():
     print(f"""
 {C}╔══════════════════════════════════════════════╗
@@ -704,6 +742,7 @@ def install_trufflehog():
         release = json.loads(result.stdout)
     except Exception as exc:
         warn(f"Failed to fetch trufflehog release info: {exc}")
+        _trufflehog_from_source(None)
         return
 
     machine = platform.machine().lower()
@@ -721,13 +760,16 @@ def install_trufflehog():
 
     if not asset_url:
         warn(f"No trufflehog release asset found for {system}/{arch}")
+        _trufflehog_from_source(release.get("tag_name"))
         return
 
     try:
         with tempfile.TemporaryDirectory() as td:
             tarball = os.path.join(td, "trufflehog.tar.gz")
-            subprocess.run(["curl", "-fsSL", "-o", tarball, asset_url],
-                           check=True, timeout=120)
+            # Release assets live on *.githubusercontent.com — _gh_fetch
+            # retries slow/dead CDN connections and tries configured mirrors.
+            if not _gh_fetch(asset_url, tarball, timeout=180):
+                raise RuntimeError("release download failed from all sources")
             with tarfile.open(tarball, "r:gz") as tf:
                 for member in tf.getmembers():
                     if member.name == "trufflehog" or member.name.endswith("/trufflehog"):
@@ -743,6 +785,32 @@ def install_trufflehog():
                 warn("trufflehog binary not found in release tarball")
     except Exception as exc:
         warn(f"trufflehog install failed: {exc}")
+    if not (BIN_DIR / "trufflehog").exists():
+        _trufflehog_from_source(release.get("tag_name"))
+
+
+def _trufflehog_from_source(tag):
+    """Build trufflehog from a git clone — no githubusercontent.com involved
+    (git via github.com, modules via proxy.golang.org).  `go install pkg@ver`
+    can't be used because trufflehog's go.mod has replace directives, but a
+    build inside the module honours them."""
+    gb = _go_bin()
+    if not shutil.which("git") or not (shutil.which(gb) or Path(gb).exists()):
+        warn("trufflehog: git/go not available for source build — install manually")
+        return
+    import tempfile
+    info(f"Building trufflehog from source ({tag or 'default branch'}) …")
+    with tempfile.TemporaryDirectory() as td:
+        src = os.path.join(td, "trufflehog")
+        clone = ["git", "clone", "--depth=1"] + (["--branch", tag] if tag else []) + [
+            "https://github.com/trufflesecurity/trufflehog.git", src]
+        try:
+            subprocess.run(clone, check=True, timeout=600)
+            subprocess.run([gb, "build", "-o", str(BIN_DIR / "trufflehog"), "."],
+                           cwd=src, env=_go_env(), check=True, timeout=1800)
+            info(f"trufflehog built and installed to {BIN_DIR / 'trufflehog'}")
+        except Exception as exc:
+            warn(f"trufflehog source build failed: {exc}")
 
 
 # ─── phase 4: git tools ──────────────────────────────────────────────────────
@@ -1098,6 +1166,7 @@ def _check_prereqs():
 
 
 def main():
+    _gh_preflight()
     banner()
     args = parse_args()
     _check_prereqs()

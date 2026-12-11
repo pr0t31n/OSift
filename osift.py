@@ -121,6 +121,11 @@ def _check_privileges() -> None:
     Linux/macOS → effective UID == 0 (root / sudo)
     Windows     → ctypes SID check for Administrator membership
     """
+    # Printing help/version must never require privileges — otherwise `osift.py
+    # --help`/`--version` fail for ordinary users, CI, and tool introspection
+    # (e.g. Crucible) that just want the usage text.
+    if any(a in ("-h", "--help", "--version", "-V") for a in sys.argv[1:]):
+        return
     if IS_WINDOWS:
         try:
             import ctypes

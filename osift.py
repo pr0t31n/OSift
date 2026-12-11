@@ -21018,7 +21018,7 @@ class IntelAggregator:
                             f"({_na.date()}). Plan renewal to avoid outage.",
                             domain=data.domain, affected=_host or cn, timestamp=ts,
                             output_file=_cert_file,
-                            title=f"SSL/TLS Certificate:Near Expiry ({_host or cn})",
+                            title="SSL/TLS Certificate: SSL/TLS Certificate Expiring Soon",
                         )
                 except (ValueError, TypeError):
                     pass
@@ -21041,7 +21041,7 @@ class IntelAggregator:
                         f"This causes TLS warnings and may indicate a misconfigured vhost.",
                         domain=data.domain, affected=_host, timestamp=ts,
                         output_file=_cert_file,
-                        title=f"SSL/TLS Certificate:Hostname Mismatch ({_host})",
+                        title="SSL/TLS Certificate: Hostname Mismatch",
                     )
 
             # ── Internal / private IPs in SANs ─────────────────────────────
@@ -21061,7 +21061,7 @@ class IntelAggregator:
                     f"in SANs: {', '.join(_internal_ips)}. This reveals internal infrastructure.",
                     domain=data.domain, affected=_host or cn, timestamp=ts,
                     output_file=_cert_file,
-                    title=f"SSL/TLS Certificate:Internal IP in SAN ({_host or cn})",
+                    title="SSL/TLS Certificate: Internal IP in SAN",
                 )
 
             # ── Wildcard certificate ───────────────────────────────────────
@@ -21073,7 +21073,7 @@ class IntelAggregator:
                     f"the private key is compromised.",
                     domain=data.domain, affected=_host or cn, timestamp=ts,
                     output_file=_cert_file,
-                    title=f"SSL/TLS Certificate:Wildcard ({_host or cn})",
+                    title="SSL/TLS Certificate: Wildcard",
                 )
 
     def _emit_dns_security_findings(self, ts: str) -> None:
@@ -21412,7 +21412,7 @@ class IntelAggregator:
                     f"SPF/DKIM failures on mail claiming to be from {_sec_dom}.",
                     domain=_sec_dom, affected=_sec_dom, timestamp=ts,
                     output_file=_sec_dns_file,
-                    title=f"DNS: Missing DMARC Record ({_sec_dom})",
+                    title="DNS: Missing DMARC Record",
                 )
             if not _sec_ss.get("spf_present"):
                 add_finding(
@@ -21421,7 +21421,7 @@ class IntelAggregator:
                     f"Without SPF, any host can send email claiming to be from {_sec_dom}.",
                     domain=_sec_dom, affected=_sec_dom, timestamp=ts,
                     output_file=_sec_dns_file,
-                    title=f"DNS: Missing SPF Record ({_sec_dom})",
+                    title="DNS: Missing SPF Record",
                 )
 
     # ─── File writer ──────────────────────────────────────────────────────────

@@ -1,5 +1,5 @@
 {
-  "version": "1.7.2",
+  "version": "1.7.3",
   "tool": "osift",
   "generated": "(complete: upgraded existing + scaffolded missing)",
   "total": 121,
@@ -106,7 +106,8 @@
       "_x_nist": [
         "CM-8",
         "CA-7"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-002",
@@ -208,7 +209,8 @@
         "CM-8",
         "CA-7",
         "RA-5"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-003",
@@ -259,7 +261,8 @@
         "CM-7",
         "CM-8",
         "SC-7"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-004",
@@ -305,7 +308,8 @@
       "_x_nist": [
         "SC-17",
         "CM-8"
-      ]
+      ],
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-005",
@@ -352,7 +356,8 @@
         "SC-17",
         "CM-8",
         "IA-3"
-      ]
+      ],
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-006",
@@ -403,7 +408,8 @@
         "SC-8",
         "SC-17",
         "IA-3"
-      ]
+      ],
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-007",
@@ -484,7 +490,8 @@
         "SC-20",
         "SC-21",
         "CM-6"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-008",
@@ -583,7 +590,8 @@
         "SC-5",
         "SC-8",
         "SI-8"
-      ]
+      ],
+      "category": "DNS"
     },
     {
       "id": "OS-009",
@@ -682,7 +690,8 @@
         "SC-5",
         "SI-8",
         "CM-6"
-      ]
+      ],
+      "category": "DNS"
     },
     {
       "id": "OS-010",
@@ -792,7 +801,8 @@
         "SC-8",
         "SI-8",
         "CM-6"
-      ]
+      ],
+      "category": "DNS"
     },
     {
       "id": "OS-011",
@@ -839,7 +849,8 @@
         "IA-5",
         "IA-2",
         "IR-4"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-012",
@@ -893,7 +904,8 @@
         "IA-5(1)",
         "IR-4",
         "SC-28"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-013",
@@ -947,7 +959,8 @@
         "SC-28",
         "SA-12",
         "CM-7"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-014",
@@ -994,7 +1007,8 @@
         "IA-2",
         "AC-7",
         "AU-2"
-      ]
+      ],
+      "category": "Enumeration"
     },
     {
       "id": "OS-015",
@@ -1048,7 +1062,8 @@
         "AC-7",
         "IR-4",
         "IA-2"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-016",
@@ -1099,7 +1114,8 @@
         "SC-20",
         "CM-8",
         "CM-6"
-      ]
+      ],
+      "category": "DNS Vulnerability"
     },
     {
       "id": "OS-017",
@@ -1206,7 +1222,8 @@
         "SC-20",
         "AC-3",
         "CM-7"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-018",
@@ -1318,7 +1335,8 @@
         "AT-2",
         "SI-8",
         "CM-8"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-019",
@@ -1368,7 +1386,8 @@
       "_x_nist": [
         "CM-7",
         "SC-8"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-020",
@@ -1449,7 +1468,8 @@
         "CM-7",
         "AC-3",
         "CM-8"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-021",
@@ -1496,7 +1516,8 @@
         "CM-7",
         "SC-7",
         "RA-5"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-022",
@@ -1547,7 +1568,8 @@
         "SI-2",
         "RA-5",
         "CM-6"
-      ]
+      ],
+      "category": "Known Vulnerability"
     },
     {
       "id": "OS-023",
@@ -1601,7 +1623,8 @@
         "SC-28",
         "CM-6",
         "AU-2"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-024",
@@ -1647,7 +1670,8 @@
       "_x_nist": [
         "CM-8",
         "SC-17"
-      ]
+      ],
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-025",
@@ -1754,7 +1778,8 @@
       "_x_nist": [
         "CM-8",
         "CA-7"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-026",
@@ -1804,7 +1829,8 @@
       "_x_nist": [
         "AT-2",
         "CM-8"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-027",
@@ -1850,7 +1876,8 @@
       "_x_nist": [
         "AT-2",
         "AT-3"
-      ]
+      ],
+      "category": "Enumeration"
     },
     {
       "id": "OS-028",
@@ -1896,7 +1923,8 @@
       "_x_nist": [
         "AT-2",
         "AT-3"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-029",
@@ -1949,7 +1977,8 @@
         "CM-7",
         "AC-3",
         "SC-28"
-      ]
+      ],
+      "category": "Sensitive File Exposed"
     },
     {
       "id": "OS-030",
@@ -2002,7 +2031,8 @@
         "SC-8",
         "SI-10",
         "CM-6"
-      ]
+      ],
+      "category": "Missing Security Header"
     },
     {
       "id": "OS-031",
@@ -2109,7 +2139,8 @@
         "IA-5",
         "IA-5(1)",
         "AC-3"
-      ]
+      ],
+      "category": "Authentication"
     },
     {
       "id": "OS-032",
@@ -2156,7 +2187,8 @@
         "CM-7",
         "RA-5",
         "CM-8"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-033",
@@ -2257,7 +2289,8 @@
       "_x_nist": [
         "SC-20",
         "CM-6"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-034",
@@ -2365,7 +2398,8 @@
         "CM-8",
         "CA-7",
         "AC-3"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-035",
@@ -2411,7 +2445,8 @@
       "_x_nist": [
         "AT-2",
         "AT-3"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-036",
@@ -2522,7 +2557,8 @@
         "SA-12",
         "CM-8",
         "CA-7"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-037",
@@ -2612,7 +2648,8 @@
       "_x_nist": [
         "RA-2",
         "PM-5"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-038",
@@ -2690,7 +2727,8 @@
       "_x_nist": [
         "RA-2",
         "CA-7"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-039",
@@ -2772,7 +2810,8 @@
       "_x_nist": [
         "CM-7",
         "SI-12"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-040",
@@ -2856,7 +2895,8 @@
       "_x_cvss_score": 0.0,
       "_x_nist": [
         "PM-5"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-041",
@@ -2949,7 +2989,8 @@
       "_x_nist": [
         "SC-28",
         "PL-4"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-042",
@@ -2998,7 +3039,8 @@
       "_x_cvss_score": 5.3,
       "_x_nist": [
         "SC-17"
-      ]
+      ],
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-043",
@@ -3089,11 +3131,12 @@
       "description": "osift detected: Phone Number Pattern Spotted - Unconfirmed. This finding indicates a security concern that requires review.",
       "impact": "Discovered phone numbers enable vishing (voice phishing) and SMS-based social engineering attacks. Combined with employee names and roles from other OSINT sources, phone numbers allow targeted pretexting calls that bypass email security controls entirely.",
       "_scaffold_from": "osift.py:9195",
-      "_template": false
+      "_template": false,
+      "category": "Discovery"
     },
     {
       "id": "OS-044",
-      "title": "Information Disclosure: Social Security pattern detected:",
+      "title": "Information Disclosure: Social Security Number Pattern Detected",
       "aliases": [
         "Social Security pattern detected:",
         "Potential PII Pattern — Social Security Number Format Detected"
@@ -3186,11 +3229,12 @@
       "description": "osift detected: Social Security pattern detected:. This finding indicates a security concern that requires review.",
       "impact": "An attacker could potentially exploit this weakness to gain partial access, disclose sensitive information, or degrade the security posture of the affected system. Exposed information aids attacker reconnaissance and reveals sensitive system details.",
       "_scaffold_from": "osift.py:9209",
-      "_template": false
+      "_template": false,
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-045",
-      "title": "DNS Information: DNS: DMARC record found",
+      "title": "DNS Information: DMARC Record Found",
       "aliases": [
         "DMARC Record Found",
         "DMARC Policy Detected"
@@ -3230,7 +3274,8 @@
         "dig",
         "nslookup",
         "dmarcian"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-046",
@@ -3290,11 +3335,12 @@
       "validation_tools": [
         "dig",
         "nslookup"
-      ]
+      ],
+      "category": "DNS"
     },
     {
       "id": "OS-047",
-      "title": "DNS Information: nslookup forward lookup: {record_summary}",
+      "title": "DNS Information: nslookup Forward Lookup Resolved",
       "aliases": [
         "DNS Forward Lookup",
         "DNS Record Enumeration"
@@ -3340,7 +3386,8 @@
         "dig",
         "nslookup",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-048",
@@ -3390,11 +3437,12 @@
       "validation_tools": [
         "dnstwist",
         "urlcrazy"
-      ]
+      ],
+      "category": "DNS Vulnerability"
     },
     {
       "id": "OS-049",
-      "title": "DNS Information: DNS: A Record",
+      "title": "DNS Information: A Record",
       "aliases": [
         "nslookup forward lookup: A"
       ],
@@ -3443,11 +3491,12 @@
         "nslookup",
         "dig",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-050",
-      "title": "DNS Information: DNS: AAAA Record",
+      "title": "DNS Information: AAAA Record",
       "aliases": [
         "nslookup forward lookup: AAAA"
       ],
@@ -3496,11 +3545,12 @@
         "nslookup",
         "dig",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-051",
-      "title": "DNS Information: DNS: MX Record",
+      "title": "DNS Information: MX Record",
       "aliases": [
         "nslookup forward lookup: MX"
       ],
@@ -3549,11 +3599,12 @@
         "nslookup",
         "dig",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-052",
-      "title": "DNS Information: DNS: NS Record",
+      "title": "DNS Information: NS Record",
       "aliases": [
         "nslookup forward lookup: NS"
       ],
@@ -3602,11 +3653,12 @@
         "nslookup",
         "dig",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-053",
-      "title": "DNS Information: DNS: TXT Record",
+      "title": "DNS Information: TXT Record",
       "aliases": [
         "nslookup forward lookup: TXT"
       ],
@@ -3655,11 +3707,12 @@
         "nslookup",
         "dig",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-054",
-      "title": "DNS Information: DNS: SOA Record",
+      "title": "DNS Information: SOA Record",
       "aliases": [
         "nslookup forward lookup: SOA"
       ],
@@ -3708,11 +3761,12 @@
         "nslookup",
         "dig",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-055",
-      "title": "DNS Information: DNS: CNAME Record",
+      "title": "DNS Information: CNAME Record",
       "aliases": [
         "nslookup forward lookup: CNAME"
       ],
@@ -3761,7 +3815,8 @@
         "nslookup",
         "dig",
         "dnsx"
-      ]
+      ],
+      "category": "DNS Information"
     },
     {
       "id": "OS-056",
@@ -3842,7 +3897,8 @@
       "validation_tools": [
         "gato",
         "actionlint"
-      ]
+      ],
+      "category": "CI/CD Security"
     },
     {
       "id": "OS-057",
@@ -3917,7 +3973,8 @@
       "validation_tools": [
         "gato",
         "actionlint"
-      ]
+      ],
+      "category": "CI/CD Security"
     },
     {
       "id": "OS-058",
@@ -3984,7 +4041,8 @@
       "validation_tools": [
         "gato",
         "actionlint"
-      ]
+      ],
+      "category": "CI/CD Security"
     },
     {
       "id": "OS-059",
@@ -4051,7 +4109,8 @@
       "remediation_effort": "Moderate",
       "validation_tools": [
         "gato"
-      ]
+      ],
+      "category": "CI/CD Security"
     },
     {
       "id": "OS-060",
@@ -4098,11 +4157,12 @@
       "validation_tools": [
         "gato",
         "actionlint"
-      ]
+      ],
+      "category": "CI/CD Security"
     },
     {
       "id": "OS-061",
-      "title": "Authentication Bypass: CDN/WAF Bypass: Origin IP Exposed",
+      "title": "Authentication Bypass: CDN/WAF Bypass — Origin IP Exposed",
       "aliases": [
         "Origin IP Behind CDN",
         "CDN Bypass Direct IP",
@@ -4172,11 +4232,12 @@
         "hakoriginfinder",
         "censys",
         "shodan"
-      ]
+      ],
+      "category": "Authentication Bypass"
     },
     {
       "id": "OS-062",
-      "title": "Authentication Bypass: CDN/WAF Bypass: Potential Origin IP",
+      "title": "Authentication Bypass: CDN/WAF Bypass — Potential Origin IP",
       "aliases": [
         "Possible Origin IP",
         "CDN Bypass Candidate"
@@ -4236,11 +4297,12 @@
         "hakoriginfinder",
         "censys",
         "shodan"
-      ]
+      ],
+      "category": "Authentication Bypass"
     },
     {
       "id": "OS-063",
-      "title": "Authentication Bypass: CDN/WAF Bypass: No Origin Exposure",
+      "title": "Authentication Bypass: CDN/WAF Bypass — No Origin Exposure",
       "aliases": [
         "CDN Origin Protected",
         "No CDN Bypass Found"
@@ -4282,7 +4344,8 @@
       "remediation_effort": "Easy",
       "validation_tools": [
         "hakoriginfinder"
-      ]
+      ],
+      "category": "Authentication Bypass"
     },
     {
       "id": "OS-064",
@@ -4343,7 +4406,8 @@
         "waymore",
         "waybackurls",
         "gau"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-065",
@@ -4421,7 +4485,8 @@
         "waymore",
         "waybackurls",
         "httpx"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-066",
@@ -4483,11 +4548,12 @@
         "waymore",
         "waybackurls",
         "httpx"
-      ]
+      ],
+      "category": "Discovery"
     },
     {
       "id": "OS-067",
-      "title": "Information Disclosure: Document Metadata: Internal Username Leaked",
+      "title": "Information Disclosure: Document Metadata — Internal Username Leaked",
       "aliases": [
         "Document Author Exposed",
         "PDF Author Metadata",
@@ -4558,11 +4624,12 @@
         "exiftool",
         "mat2",
         "pdfid"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-068",
-      "title": "Information Disclosure: Document Metadata: Software Version Disclosed",
+      "title": "Information Disclosure: Document Metadata — Software Version Disclosed",
       "aliases": [
         "PDF Creator Software",
         "Document Producer Version",
@@ -4618,11 +4685,12 @@
       "validation_tools": [
         "exiftool",
         "mat2"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-069",
-      "title": "Information Disclosure: Document Metadata: Internal File Path Leaked",
+      "title": "Information Disclosure: Document Metadata — Internal File Path Leaked",
       "aliases": [
         "Document File Path Exposed",
         "Internal Path in Metadata"
@@ -4682,11 +4750,12 @@
       "validation_tools": [
         "exiftool",
         "mat2"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-070",
-      "title": "Information Disclosure: Document Metadata: Email Address Leaked",
+      "title": "Information Disclosure: Document Metadata — Email Address Leaked",
       "aliases": [
         "Email in Document Metadata",
         "EXIF Email"
@@ -4743,11 +4812,12 @@
       "validation_tools": [
         "exiftool",
         "mat2"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-071",
-      "title": "Information Disclosure: Document Metadata: GPS Coordinates Leaked",
+      "title": "Information Disclosure: Document Metadata — GPS Coordinates Leaked",
       "aliases": [
         "EXIF GPS Data",
         "Photo Location Metadata",
@@ -4815,11 +4885,12 @@
       "validation_tools": [
         "exiftool",
         "mat2"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-072",
-      "title": "Information Disclosure: Document Metadata: Audit Summary",
+      "title": "Information Disclosure: Document Metadata — Audit Summary",
       "aliases": [
         "Document Metadata Scan Summary",
         "EXIF Audit Report"
@@ -4862,7 +4933,8 @@
       "validation_tools": [
         "exiftool",
         "mat2"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-073",
@@ -4903,7 +4975,8 @@
       "remediation_component": "Network",
       "remediation_category": "Patch Management",
       "remediation_effort": "Moderate",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Known Vulnerable"
     },
     {
       "id": "OS-074",
@@ -4944,7 +5017,8 @@
       "remediation_component": "Network",
       "remediation_category": "Patch Management",
       "remediation_effort": "Moderate",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Known Vulnerable"
     },
     {
       "id": "OS-075",
@@ -4983,7 +5057,8 @@
       "remediation_component": "Network",
       "remediation_category": "Configuration",
       "remediation_effort": "Easy",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Enumeration"
     },
     {
       "id": "OS-076",
@@ -5022,7 +5097,8 @@
       "remediation_component": "Network",
       "remediation_category": "Configuration",
       "remediation_effort": "Easy",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Enumeration"
     },
     {
       "id": "OS-077",
@@ -5061,7 +5137,8 @@
       "remediation_component": "Network",
       "remediation_category": "Configuration",
       "remediation_effort": "Easy",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Enumeration"
     },
     {
       "id": "OS-078",
@@ -5102,7 +5179,8 @@
       "remediation_component": "Network",
       "remediation_category": "Access Control",
       "remediation_effort": "Moderate",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-079",
@@ -5141,7 +5219,8 @@
       "remediation_component": "Network",
       "remediation_category": "Configuration",
       "remediation_effort": "Easy",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Discovery"
     },
     {
       "id": "OS-080",
@@ -5188,7 +5267,8 @@
       "remediation_component": "Network",
       "remediation_category": "Incident Response",
       "remediation_effort": "Significant",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-081",
@@ -5227,7 +5307,8 @@
       "remediation_component": "Network",
       "remediation_category": "Incident Response",
       "remediation_effort": "Significant",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-082",
@@ -5266,7 +5347,8 @@
       "remediation_component": "Network",
       "remediation_category": "Incident Response",
       "remediation_effort": "Significant",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-083",
@@ -5307,7 +5389,8 @@
       "remediation_component": "Application",
       "remediation_category": "Incident Response",
       "remediation_effort": "Significant",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-084",
@@ -5346,7 +5429,8 @@
       "remediation_component": "Network",
       "remediation_category": "Incident Response",
       "remediation_effort": "Moderate",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-085",
@@ -5393,7 +5477,8 @@
       "remediation_component": "Network",
       "remediation_category": "Incident Response",
       "remediation_effort": "Major",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-086",
@@ -5432,7 +5517,8 @@
       "remediation_component": "Network",
       "remediation_category": "Incident Response",
       "remediation_effort": "Moderate",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-087",
@@ -5473,7 +5559,8 @@
       "remediation_component": "Authentication",
       "remediation_category": "Access Control",
       "remediation_effort": "Significant",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Threat Intel"
     },
     {
       "id": "OS-088",
@@ -5512,7 +5599,8 @@
       "remediation_component": "Network",
       "remediation_category": "Configuration",
       "remediation_effort": "Easy",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Discovery"
     },
     {
       "id": "OS-089",
@@ -5551,7 +5639,8 @@
       "remediation_component": "Network",
       "remediation_category": "Configuration",
       "remediation_effort": "Easy",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "DNS Information"
     },
     {
       "id": "OS-090",
@@ -5592,7 +5681,8 @@
       "remediation_effort": "Easy",
       "validation_tools": [
         "maigret"
-      ]
+      ],
+      "category": "Enumeration"
     },
     {
       "id": "OS-091",
@@ -5633,7 +5723,8 @@
       "remediation_component": "Application",
       "remediation_category": "Input Validation",
       "remediation_effort": "Easy",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Discovery"
     },
     {
       "id": "OS-092",
@@ -5678,7 +5769,8 @@
       "remediation_component": "Authentication",
       "remediation_category": "Access Control",
       "remediation_effort": "Significant",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-093",
@@ -5721,7 +5813,8 @@
       "remediation_component": "Authentication",
       "remediation_category": "Access Control",
       "remediation_effort": "Moderate",
-      "validation_tools": []
+      "validation_tools": [],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-094",
@@ -5767,7 +5860,8 @@
         "trufflehog",
         "gitleaks",
         "gitdorker"
-      ]
+      ],
+      "category": "Information Disclosure"
     },
     {
       "id": "OS-095",
@@ -5833,7 +5927,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "SPF record uses '+all', allowing any server to send mail as this domain.",
-      "impact": "This completely negates SPF protection. Any host on the internet can send email that passes SPF checks for this domain, enabling trivial phishing and business-email-compromise attacks with no detectable authentication failure."
+      "impact": "This completely negates SPF protection. Any host on the internet can send email that passes SPF checks for this domain, enabling trivial phishing and business-email-compromise attacks with no detectable authentication failure.",
+      "category": "DNS"
     },
     {
       "id": "OS-096",
@@ -5899,7 +5994,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "SPF record uses '~all' (softfail). Mail from unauthorised sources is flagged but not rejected.",
-      "impact": "Spoofed email from this domain may reach recipients' inboxes, albeit with a softfail indicator. Some mail servers ignore softfail, so phishing messages can still succeed, especially when DMARC is absent or set to p=none."
+      "impact": "Spoofed email from this domain may reach recipients' inboxes, albeit with a softfail indicator. Some mail servers ignore softfail, so phishing messages can still succeed, especially when DMARC is absent or set to p=none.",
+      "category": "DNS"
     },
     {
       "id": "OS-097",
@@ -5965,7 +6061,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "SPF record uses '?all' (neutral), providing no meaningful protection against spoofing.",
-      "impact": "A neutral SPF result tells receivers nothing about unauthorised senders. It is functionally equivalent to having no SPF record and provides zero protection against email spoofing."
+      "impact": "A neutral SPF result tells receivers nothing about unauthorised senders. It is functionally equivalent to having no SPF record and provides zero protection against email spoofing.",
+      "category": "DNS"
     },
     {
       "id": "OS-098",
@@ -6031,7 +6128,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "SPF record has no 'all' mechanism. Receiving servers may treat unlisted senders inconsistently.",
-      "impact": "Without an explicit 'all' mechanism, different receiving servers apply different default policies to unlisted senders — some accept, some softfail, some reject. This inconsistency means spoofed mail delivery is unpredictable but not prevented."
+      "impact": "Without an explicit 'all' mechanism, different receiving servers apply different default policies to unlisted senders — some accept, some softfail, some reject. This inconsistency means spoofed mail delivery is unpredictable but not prevented.",
+      "category": "DNS"
     },
     {
       "id": "OS-099",
@@ -6072,11 +6170,12 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "SPF record present with a strict policy. Authorized senders are enumerated.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-100",
-      "title": "DNS: DMARC Policy: Monitor Only",
+      "title": "DNS: DMARC Policy Monitor Only",
       "aliases": [],
       "source_tools": [
         "osift"
@@ -6138,11 +6237,12 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DMARC policy is 'p=none' (monitor only). Spoofed emails are reported but not blocked.",
-      "impact": "While DMARC aggregate reports (RUA) are collected, failing messages still reach recipients. An attacker can spoof email from this domain and the messages will be delivered, albeit with a DMARC fail indicator. The domain is in monitoring mode and not yet enforcing."
+      "impact": "While DMARC aggregate reports (RUA) are collected, failing messages still reach recipients. An attacker can spoof email from this domain and the messages will be delivered, albeit with a DMARC fail indicator. The domain is in monitoring mode and not yet enforcing.",
+      "category": "DNS"
     },
     {
       "id": "OS-101",
-      "title": "DNS: DMARC Policy: Quarantine",
+      "title": "DNS: DMARC Policy Quarantine",
       "aliases": [],
       "source_tools": [
         "osift"
@@ -6204,11 +6304,12 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DMARC policy is 'p=quarantine'. Spoofed messages are sent to spam/quarantine.",
-      "impact": "Spoofed messages are quarantined rather than rejected outright. An attacker's forged emails will land in recipients' spam folders, where they could still be read. Full protection requires p=reject."
+      "impact": "Spoofed messages are quarantined rather than rejected outright. An attacker's forged emails will land in recipients' spam folders, where they could still be read. Full protection requires p=reject.",
+      "category": "DNS"
     },
     {
       "id": "OS-102",
-      "title": "DNS: DMARC Policy: Reject",
+      "title": "DNS: DMARC Policy Reject",
       "aliases": [],
       "source_tools": [
         "osift"
@@ -6245,7 +6346,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DMARC policy is 'p=reject' — optimal configuration. Spoofed messages are rejected outright.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-103",
@@ -6286,11 +6388,12 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DMARC record present with a recognized policy.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-104",
-      "title": "DNS: DMARC Subdomain Policy: Monitor Only",
+      "title": "DNS: DMARC Subdomain Policy Monitor Only",
       "aliases": [],
       "source_tools": [
         "osift"
@@ -6352,7 +6455,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DMARC subdomain policy is 'sp=none' while the apex policy is stricter. Subdomains can still be spoofed.",
-      "impact": "An attacker can spoof email from any subdomain (e.g. hr.example.com, it.example.com) because the subdomain-specific policy overrides the apex domain's enforcement. This is a common oversight that leaves a wide spoofing surface."
+      "impact": "An attacker can spoof email from any subdomain (e.g. hr.example.com, it.example.com) because the subdomain-specific policy overrides the apex domain's enforcement. This is a common oversight that leaves a wide spoofing surface.",
+      "category": "DNS"
     },
     {
       "id": "OS-105",
@@ -6405,7 +6509,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "CAA record restricts apex certificate issuance but has no 'issuewild' tag. Wildcard certificates may be issued by any CA.",
-      "impact": "Although apex certificate issuance is restricted, a CA not in the permitted list can still issue wildcard certificates (*.example.com). An attacker who exploits a CA validation flaw can obtain a wildcard certificate covering all subdomains."
+      "impact": "Although apex certificate issuance is restricted, a CA not in the permitted list can still issue wildcard certificates (*.example.com). An attacker who exploits a CA validation flaw can obtain a wildcard certificate covering all subdomains.",
+      "category": "DNS"
     },
     {
       "id": "OS-106",
@@ -6446,7 +6551,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "CAA record restricts certificate issuance to specified CAs, including wildcard coverage.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-107",
@@ -6506,7 +6612,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DNSSEC is not enabled. DNS responses can be forged via cache poisoning or MITM.",
-      "impact": "Without DNSSEC, an attacker positioned on the network path can forge DNS responses, redirecting users to malicious servers. This enables credential theft, malware delivery, and man-in-the-middle attacks against any service that relies on DNS resolution for this domain."
+      "impact": "Without DNSSEC, an attacker positioned on the network path can forge DNS responses, redirecting users to malicious servers. This enables credential theft, malware delivery, and man-in-the-middle attacks against any service that relies on DNS resolution for this domain.",
+      "category": "DNS"
     },
     {
       "id": "OS-108",
@@ -6548,7 +6655,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DNSSEC is enabled. DNS responses are cryptographically signed.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-109",
@@ -6589,7 +6697,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "DKIM public key(s) found on one or more selectors.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-110",
@@ -6655,7 +6764,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "One or more DKIM selectors have an empty public key (p=), indicating intentional revocation.",
-      "impact": "A revoked DKIM key means messages signed with that selector will fail DKIM validation. If mail flows still depend on the revoked selector, legitimate email may be rejected or flagged, and DMARC alignment may fail."
+      "impact": "A revoked DKIM key means messages signed with that selector will fail DKIM validation. If mail flows still depend on the revoked selector, legitimate email may be rejected or flagged, and DMARC alignment may fail.",
+      "category": "DNS"
     },
     {
       "id": "OS-111",
@@ -6721,7 +6831,8 @@
       "remediation_effort": "Moderate",
       "validation_tools": [],
       "description": "One or more DKIM selectors use an RSA key shorter than 2048 bits.",
-      "impact": "RSA keys below 2048 bits can be factored with modern hardware. An attacker who recovers the private key can sign forged email that passes DKIM validation, enabling authenticated phishing from this domain."
+      "impact": "RSA keys below 2048 bits can be factored with modern hardware. An attacker who recovers the private key can sign forged email that passes DKIM validation, enabling authenticated phishing from this domain.",
+      "category": "DNS"
     },
     {
       "id": "OS-112",
@@ -6781,7 +6892,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "No MTA-STS policy found. MTA-STS forces SMTP connections to use TLS, preventing downgrade attacks on inbound mail.",
-      "impact": "Without MTA-STS, an attacker on the network path between sending and receiving mail servers can strip STARTTLS via a downgrade attack, intercepting email in cleartext. Sensitive communications (credentials, invoices, PII) are exposed."
+      "impact": "Without MTA-STS, an attacker on the network path between sending and receiving mail servers can strip STARTTLS via a downgrade attack, intercepting email in cleartext. Sensitive communications (credentials, invoices, PII) are exposed.",
+      "category": "DNS"
     },
     {
       "id": "OS-113",
@@ -6822,7 +6934,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "MTA-STS policy record present. Inbound SMTP connections are required to use TLS.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-114",
@@ -6876,7 +6989,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "No TLS-RPT reporting record found. TLS-RPT delivers aggregate reports about STARTTLS failures.",
-      "impact": "Without TLS-RPT, the domain owner has no visibility into STARTTLS failures on inbound mail. Downgrade attacks, certificate errors, and misconfigured sending servers go undetected, leaving mail delivery issues and potential interception invisible."
+      "impact": "Without TLS-RPT, the domain owner has no visibility into STARTTLS failures on inbound mail. Downgrade attacks, certificate errors, and misconfigured sending servers go undetected, leaving mail delivery issues and potential interception invisible.",
+      "category": "DNS"
     },
     {
       "id": "OS-115",
@@ -6918,7 +7032,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "TLS-RPT reporting record present. Aggregate TLS failure reports are delivered.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-116",
@@ -6959,7 +7074,8 @@
       "remediation_effort": "Low",
       "validation_tools": [],
       "description": "BIMI (Brand Indicators for Message Identification) record found. The domain publishes a brand logo for authenticated email.",
-      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls."
+      "impact": "This finding provides informational context about the environment useful for security assessment and hardening. Security misconfigurations expose unnecessary attack surface or weaken defensive controls.",
+      "category": "DNS"
     },
     {
       "id": "OS-117",
@@ -6998,7 +7114,8 @@
       "remediation_effort": "",
       "validation_tools": [],
       "description": "The certificate served on the host does not match the requested hostname (CN/SAN mismatch). This causes TLS warnings and may indicate a misconfigured virtual host or a mis-issued certificate.",
-      "impact": ""
+      "impact": "",
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-118",
@@ -7037,7 +7154,8 @@
       "remediation_effort": "",
       "validation_tools": [],
       "description": "The certificate's Subject Alternative Name list includes an internal/private IP address, leaking internal network information to anyone who inspects the certificate.",
-      "impact": ""
+      "impact": "",
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-119",
@@ -7074,7 +7192,8 @@
       "remediation_effort": "",
       "validation_tools": [],
       "description": "A wildcard certificate is in use. Wildcards simplify management but broaden the blast radius: a single compromised private key covers every host under the wildcard scope.",
-      "impact": ""
+      "impact": "",
+      "category": "SSL/TLS Certificate"
     },
     {
       "id": "OS-120",
@@ -7111,7 +7230,8 @@
       "remediation_effort": "",
       "validation_tools": [],
       "description": "The organization's email address naming convention was inferred from discovered addresses. The pattern enables generation of targeted email addresses for phishing and social engineering given any known employee name.",
-      "impact": ""
+      "impact": "",
+      "category": "Discovery"
     },
     {
       "id": "OS-121",
@@ -7148,7 +7268,108 @@
       "remediation_effort": "",
       "validation_tools": [],
       "description": "Domain registration uses a WHOIS privacy / redaction service, limiting the registrant information available through OSINT.",
-      "impact": ""
+      "impact": "",
+      "category": "Discovery"
+    },
+    {
+      "id": "OS-122",
+      "title": "Discovery: DNS Records Resolved",
+      "aliases": [
+        "DNS: DNS Records Resolved"
+      ],
+      "source_tools": [
+        "osift"
+      ],
+      "risk": "INFO",
+      "cwe": [
+        "CWE-200"
+      ],
+      "cve_examples": [],
+      "cvss_v3_base": 0.0,
+      "cvss_vector": "N/A",
+      "nessus_plugin_ids": [
+        12053
+      ],
+      "qualys_qids": [],
+      "owasp_web": "",
+      "owasp_api": "",
+      "nist_csf2": [
+        "ID.AM-01",
+        "ID.AM-03"
+      ],
+      "nist_800_53": [
+        "CM-8",
+        "RA-2"
+      ],
+      "nist_800_171": [
+        "3.4.1"
+      ],
+      "pci_dss_4": [
+        "12.5.1"
+      ],
+      "iso_27001": [
+        "A.8.1.1"
+      ],
+      "iso_27002": [
+        "8.1.1"
+      ],
+      "soc2": [
+        "CC6.1"
+      ],
+      "hitrust": [],
+      "gdpr": [],
+      "mitre_attack": [
+        {
+          "technique": "T1590.001",
+          "tactic": "Reconnaissance",
+          "name": "Gather Victim Network Information: Domain Properties"
+        }
+      ],
+      "searchsploit_terms": [],
+      "metasploit_modules": [],
+      "kev": false,
+      "remediation_brief": "No action required; informational discovery output.",
+      "remediation_component": "Process",
+      "remediation_category": "Asset Management",
+      "remediation_effort": "Low",
+      "validation_tools": [
+        {
+          "name": "dnsx",
+          "type": "cli",
+          "url": "https://github.com/projectdiscovery/dnsx",
+          "install": "go install github.com/projectdiscovery/dnsx/cmd/dnsx@latest",
+          "command": "subfinder -d TARGET -all | dnsx -a -aaaa -cname -mx -txt -resp\ndnsx -d TARGET -w dns-wordlist.txt -a",
+          "description": "Fast DNS resolver and bulk DNS enumeration with wildcard filtering"
+        },
+        {
+          "name": "subfinder",
+          "type": "cli",
+          "url": "https://github.com/projectdiscovery/subfinder",
+          "install": "go install github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest",
+          "command": "subfinder -d TARGET -all -o subdomains.txt",
+          "description": "Passive subdomain enumeration using 40+ sources (certificate transparency, DNS, APIs)"
+        },
+        {
+          "name": "nmap",
+          "type": "cli",
+          "url": "https://nmap.org",
+          "install": "apt-get install nmap  OR  brew install nmap",
+          "command": "nmap -sV -sC --script vuln -p TARGET\nnmap -sV --script ssl-enum-ciphers -p 443 TARGET",
+          "description": "Network discovery and security scanning with 600+ NSE scripts"
+        }
+      ],
+      "description": "Forward DNS resolution enumerated the domain's published records (A/AAAA/MX/NS/TXT/SOA/CNAME).",
+      "impact": "Informational; confirms externally observable DNS records for the target.",
+      "_x_severity": "INFO",
+      "_x_category": "Reconnaissance",
+      "_x_remediation": "Review all discovered subdomains for unintended exposure. Ensure internal/development subdomains are not publicly resolvable where unnecessary.",
+      "_x_references": [],
+      "_x_cvss_score": 0.0,
+      "_x_nist": [
+        "CM-8",
+        "CA-7"
+      ],
+      "category": "Discovery"
     }
   ]
 }

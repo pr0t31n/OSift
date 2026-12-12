@@ -2574,6 +2574,13 @@ class FindingStore:
                         pass
                 return fp
 
+            # Category rule: the category is the text before the first colon of
+            # the finding title. Derive it from an explicit title so the stored
+            # category and the title prefix can never disagree (single chokepoint).
+            _expl_title = extra.get("title")
+            if _expl_title and ":" in _expl_title:
+                category = _expl_title.split(":", 1)[0].strip()
+
             finding: Dict[str, Any] = {
                 "finding_id":   fp,
                 "type":         type,
@@ -15798,7 +15805,7 @@ class DNSEnrichmentRunner:
                         domain=self.domain,
                         affected=fqdn,
                         output_file=_a_out,
-                        title="DNS: DNS Records Resolved",
+                        title="Discovery: DNS Records Resolved",
                     )
                 # Write per-FQDN file for evidence linking
                 _fqdn_file = self.out_dig / f"{_safe_filename(fqdn)}.json"
@@ -15891,7 +15898,7 @@ class DNSEnrichmentRunner:
                     detail=f"TXT records resolved: {'; '.join(txt_records[:5])}",
                     host=self.domain, domain=self.domain, affected=host,
                     output_file=str(_host_file),
-                    title="DNS: DNS Records Resolved",
+                    title="Discovery: DNS Records Resolved",
                 )
 
             sub_entry = self.data.subdomains.setdefault(
@@ -20989,7 +20996,7 @@ class IntelAggregator:
                     f"or misconfigured CA-issued certificate.",
                     domain=data.domain, affected=_host or cn, timestamp=ts,
                     output_file=_cert_file,
-                    title=f"SSL/TLS Certificate:Self-Signed ({_host or cn})",
+                    title="SSL/TLS Certificate: Self-Signed",
                 )
 
             # ── Expired / near-expiry ──────────────────────────────────────
@@ -21008,7 +21015,7 @@ class IntelAggregator:
                             f"abandoned infrastructure.",
                             domain=data.domain, affected=_host or cn, timestamp=ts,
                             output_file=_cert_file,
-                            title=f"SSL/TLS Certificate:Expired ({_host or cn})",
+                            title="SSL/TLS Certificate: Expired",
                         )
                     elif _na - _now < _30d:
                         _days = (_na - _now).days
@@ -21177,7 +21184,7 @@ class IntelAggregator:
                     "legitimate senders are covered.",
                     domain=domain, affected=domain, timestamp=ts,
                     output_file=_dns_rec_file,
-                    title="DNS: DMARC Policy: Monitor Only",
+                    title="DNS: DMARC Policy Monitor Only",
                 )
             elif dmarc_policy == "quarantine":
                 add_finding(
@@ -21185,7 +21192,7 @@ class IntelAggregator:
                     "DMARC policy is 'p=quarantine'. Consider upgrading to 'p=reject' for maximum spoofing protection.",
                     domain=domain, affected=domain, timestamp=ts,
                     output_file=_dns_rec_file,
-                    title="DNS: DMARC Policy: Quarantine",
+                    title="DNS: DMARC Policy Quarantine",
                 )
             elif dmarc_policy == "reject":
                 add_finding(
@@ -21193,7 +21200,7 @@ class IntelAggregator:
                     "DMARC policy is 'p=reject' — optimal configuration. Spoofed messages are rejected outright.",
                     domain=domain, affected=domain, timestamp=ts,
                     output_file=_dns_rec_file,
-                    title="DNS: DMARC Policy: Reject",
+                    title="DNS: DMARC Policy Reject",
                 )
             else:
                 add_finding(
@@ -21220,7 +21227,7 @@ class IntelAggregator:
                     f"Set sp=quarantine or sp=reject.",
                     domain=domain, affected=f"*.{domain}", timestamp=ts,
                     output_file=_dns_rec_file,
-                    title="DNS: DMARC Subdomain Policy: Monitor Only",
+                    title="DNS: DMARC Subdomain Policy Monitor Only",
                 )
 
         # ── CAA ───────────────────────────────────────────────────────────────
